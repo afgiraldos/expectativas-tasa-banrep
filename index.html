@@ -169,11 +169,11 @@
         </div>
         <div>
           <dt>Última decisión oficial</dt>
-          <dd><span class="cap">30 de oct de 2026</span> · Última decisión (30 oct 2026): mantener en 12,25% — votación 4 por mantener, 3 por subir a 12,50%.</dd>
+          <dd><span class="cap">18 de dic de 2026</span> · Última decisión (18 dic 2026): subir 25 pb a 12,50% — votación 4 por subir, 2 por mantener y 1 por recortar 50 pb.</dd>
         </div>
         <div>
           <dt>Última verificación del servidor</dt>
-          <dd>25 de nov de 2026, 2:56 p. m. · Decisión oficial registrada</dd>
+          <dd>18 de dic de 2026 · Decisión oficial registrada</dd>
         </div>
       </dl>
 
@@ -181,14 +181,14 @@
       <div class="cards">
         <section class="card">
           <p class="label">Tasa actual</p>
-          <div class="main"><span class="big">12,25%</span></div>
-          <div class="foot">Vigente desde el 3 de nov de 2026.</div>
+          <div class="main"><span class="big">12,50%</span></div>
+          <div class="foot">Vigente desde el 21 de dic de 2026.</div>
         </section>
 
         <section class="card">
           <p class="label">Próxima decisión</p>
           <div class="main">
-            <span class="next-date">viernes, 18 de diciembre de 2026</span>
+            <span class="next-date">viernes, 29 de enero de 2027</span>
             <div class="countdown" id="countdown" role="timer" aria-label="Cuenta regresiva a la próxima decisión">—</div>
           </div>
           <div class="foot" id="next-foot">Reunión de la Junta Directiva · anuncio desde la 1:00 p. m.</div>
@@ -196,13 +196,13 @@
 
         <section class="card">
           <p class="label">Próxima reunión · esperada</p>
-          <div class="main"><span class="big">12,25%</span><span class="next-delta" style="color:var(--dim)">0 pb</span></div>
-          <div class="foot">El consenso no espera movimiento en esta reunión.</div>
+          <div class="main"><span class="big">12,25%</span><span class="next-delta" style="color:var(--down)">−25 pb</span></div>
+          <div class="foot">El consenso espera una tasa 25 pb por debajo de la vigente.</div>
         </section>
 
         <section class="card">
           <p class="label">Panorama 12 meses</p>
-          <div class="main"><span class="big" style="color:var(--down)">−125 pb</span></div>
+          <div class="main"><span class="big" style="color:var(--down)">−150 pb</span></div>
           <div class="foot">Tasa esperada hacia 17 de dic de 2027: 11,00% según la senda del consenso.</div>
         </section>
       </div>
@@ -247,7 +247,7 @@
 
     <script>
       // ============ DATOS — snapshot del Space, EME noviembre 2026 ============
-      var CURRENT_RATE = 12.25; // vigente desde el 3-nov-2026
+      var CURRENT_RATE = 12.50; // vigente desde el 21-dic-2026 (subió 25 pb el 18-dic-2026)
       // published: true = mediana publicada por la EME (ancla); false = Estimado
       var MEETINGS = [
         { iso: "2026-12-18", label: "18 dic 2026", rate: 12.25, published: true  },
@@ -265,7 +265,7 @@
         var p = iso.split("-");
         return Date.UTC(+p[0], +p[1] - 1, +p[2], 18, 0, 0);
       }
-      var NEXT_DECISION = meetingInstant(MEETINGS[0].iso);
+      var NEXT_DECISION = meetingInstant(MEETINGS[1].iso);
 
       // ============ Formato es-CO: coma decimal ============
       function fmtPct(x) { return x.toFixed(2).replace(".", ",") + "%"; }
