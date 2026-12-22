@@ -165,7 +165,7 @@
       <dl class="status">
         <div>
           <dt>Edición de la encuesta</dt>
-          <dd>Encuesta Mensual de Expectativas — noviembre de 2026 · publicada el 18 de nov de 2026 · <a href="https://www.banrep.gov.co/es/resultados-mensuales-expectativas-analistas-economicos" target="_blank" rel="noopener">Ver la edición utilizada</a></dd>
+          <dd>Encuesta Mensual de Expectativas — diciembre de 2026 · encuesta del 9 al 11 de dic de 2026 · publicada el 16 de dic de 2026 · <a href="https://www.banrep.gov.co/es/resultados-mensuales-expectativas-analistas-economicos" target="_blank" rel="noopener">Ver la edición utilizada</a></dd>
         </div>
         <div>
           <dt>Última decisión oficial</dt>
@@ -173,7 +173,7 @@
         </div>
         <div>
           <dt>Última verificación del servidor</dt>
-          <dd>18 de dic de 2026 · Decisión oficial registrada</dd>
+          <dd>22 de dic de 2026 · EME de diciembre registrada (fecha de corte: 16 de dic de 2026)</dd>
         </div>
       </dl>
 
@@ -202,8 +202,8 @@
 
         <section class="card">
           <p class="label">Panorama 12 meses</p>
-          <div class="main"><span class="big" style="color:var(--down)">−150 pb</span></div>
-          <div class="foot">Tasa esperada hacia 17 de dic de 2027: 11,00% según la senda del consenso.</div>
+          <div class="main"><span class="big" style="color:var(--down)">−138 pb</span></div>
+          <div class="foot">Tasa esperada hacia 17 de dic de 2027: 11,125% según la senda del consenso.</div>
         </section>
       </div>
 
@@ -211,7 +211,7 @@
       <section class="panel chart-panel">
         <div class="chart-head">
           <h2 class="sec">Senda esperada de la tasa</h2>
-          <p class="chart-legend"><span class="g">●</span> mediana publicada · ○ estimado · línea continua: entre medianas publicadas · línea punteada: tramo estimado · <span class="r">- -</span> tasa vigente</p>
+          <p class="chart-legend"><span class="g">●</span> mediana publicada por la EME · <span class="r">- -</span> tasa vigente</p>
         </div>
         <div id="chart"></div>
       </section>
@@ -228,7 +228,7 @@
           </div>
           <div id="rows"></div>
         </div>
-        <p class="table-note">Los cambios son diferencias directas entre tasas: de 11,50% a 11,00% hay −50 pb; si dos puntos tienen la misma tasa, el cambio es 0 pb. La primera fila se compara contra la tasa vigente.</p>
+        <p class="table-note">Los cambios son diferencias directas entre tasas: de 11,50% a 11,125% hay −38 pb (redondeado); si dos puntos tienen la misma tasa, el cambio es 0 pb. La primera fila se compara contra la tasa vigente.</p>
       </section>
 
       <!-- Fuente y metodología -->
@@ -236,9 +236,9 @@
         <h2 class="sec">Fuente y metodología</h2>
         <div class="body">
           <p>La senda se construye con el <strong>consenso de analistas</strong> de la Encuesta Mensual de Expectativas (EME) del Banco de la República — <a href="https://www.banrep.gov.co/es/resultados-mensuales-expectativas-analistas-economicos" target="_blank" rel="noopener">resultados oficiales de la edición utilizada</a>. Es la ruta gratuita: en Colombia la curva swap IBR/OIS en vivo la calcula Precia y solo se consigue en terminales pagas (Bloomberg, LSEG), así que aquí no hay precios de mercado sino medianas de encuesta.</p>
-          <p>Los puntos marcados como <em>mediana publicada</em> son valores que la EME publica para ese horizonte exacto y se conservan tal cual. Cuando un punto de la senda cae entre dos medianas publicadas y la encuesta no trae valor para ese horizonte, el punto es un <strong>estimado</strong>: se interpola linealmente en el tiempo entre las dos medianas vecinas y se redondea al múltiplo de 5 pb más cercano. La regla queda documentada aquí y el punto va etiquetado como «Estimado» en la tabla y en la gráfica.</p>
-          <p>La tasa vigente y la última decisión oficial se verifican contra los comunicados de la Junta Directiva en banrep.gov.co; una decisión entre encuestas actualiza la tasa vigente y todos los cambios en puntos básicos sin alterar las medianas publicadas. Si una lectura de fuentes falla, la página conserva la última edición válida y lo indica arriba con su fecha. Cuando la edición de la EME publica los percentiles 10 y 90 de las respuestas, se muestran como banda de dispersión en la gráfica.</p>
-          <p>Fuentes: Encuesta Mensual de Expectativas de Analistas Económicos del BanRep (noviembre de 2026, medianas) e Informe de Política Monetaria de octubre de 2026, cuya senda del equipo técnico va alineada con la encuesta (alrededor de 12,5%) hasta mediados de 2027. Itaú (19 nov 2026) resume la encuesta igual — quieto en diciembre, +25 pb en marzo de 2027, cierre de 2027 en 11,0% — y la EOF de Fedesarrollo de noviembre también espera el cierre de 2026 en 12,25%. Las reuniones marcadas como ancla son medianas directas de la encuesta; las demás son una interpolación gradual entre anclas construida para esta página.</p>
+          <p>En esta edición todos los puntos de la senda son <em>medianas publicadas</em> por la EME para su horizonte y se conservan tal cual, sin estimados ni interpolaciones: 12,25% de enero a junio de 2027, 12,00% en julio y agosto, 11,75% en septiembre, 11,50% en octubre y noviembre y 11,125% en diciembre de 2027. El cuadro oficial de diciembre no publica percentiles numéricos (p10/p90), así que la gráfica no muestra banda de dispersión.</p>
+          <p>La tasa vigente y la última decisión oficial se verifican contra los comunicados de la Junta Directiva en banrep.gov.co; una decisión entre encuestas actualiza la tasa vigente y todos los cambios en puntos básicos sin alterar las medianas publicadas. La encuesta se realizó del 9 al 11 de diciembre de 2026, antes de la decisión del 18 de diciembre que subió la tasa a 12,50%, por eso la mediana de enero (12,25%) queda 25 pb por debajo de la vigente. Si una lectura de fuentes falla, la página conserva la última edición válida y lo indica arriba con su fecha.</p>
+          <p>Fuentes: Encuesta Mensual de Expectativas de Analistas Económicos del BanRep, edición de <strong>diciembre de 2026</strong> (medianas de la hoja TASA_INTERV del cuadro oficial <em>res_inf_dic2026.xlsx</em>, fecha de corte 16 de diciembre de 2026).</p>
           <p class="dim">Fuentes: <a href="https://www.banrep.gov.co/es/resultados-mensuales-expectativas-analistas-economicos" target="_blank" rel="noopener">Banco de la República — Resultados mensuales de la EME</a> y <a href="https://www.banrep.gov.co/es/listado/2100" target="_blank" rel="noopener">Política monetaria</a> (tasa vigente, calendario de reuniones y decisiones de la Junta). Los datos se verifican una vez al mes, tras la publicación de cada nueva encuesta, o con el botón «Actualizar».</p>
         </div>
       </section>
@@ -246,29 +246,39 @@
     </main>
 
     <script>
-      // ============ DATOS — snapshot del Space, EME noviembre 2026 ============
+      // ============ DATOS — snapshot del Space, EME diciembre 2026 ============
+      // Encuesta 9–11 dic 2026, publicada 16 dic 2026 (res_inf_dic2026.xlsx, hoja TASA_INTERV).
       var CURRENT_RATE = 12.50; // vigente desde el 21-dic-2026 (subió 25 pb el 18-dic-2026)
-      // published: true = mediana publicada por la EME (ancla); false = Estimado
+      // Todas son medianas publicadas por la EME (anclas directas, sin estimados).
       var MEETINGS = [
-        { iso: "2026-12-18", label: "18 dic 2026", rate: 12.25, published: true  },
-        { iso: "2027-01-29", label: "29 ene 2027", rate: 12.25, published: false },
-        { iso: "2027-03-31", label: "31 mar 2027", rate: 12.50, published: true  },
-        { iso: "2027-04-30", label: "30 abr 2027", rate: 12.50, published: false },
-        { iso: "2027-06-30", label: "30 jun 2027", rate: 12.25, published: false },
-        { iso: "2027-07-30", label: "30 jul 2027", rate: 12.00, published: true  },
-        { iso: "2027-09-30", label: "30 sep 2027", rate: 11.75, published: false },
-        { iso: "2027-10-29", label: "29 oct 2027", rate: 11.50, published: false },
-        { iso: "2027-12-17", label: "17 dic 2027", rate: 11.00, published: true  }
+        { iso: "2027-01-29", label: "29 ene 2027", rate: 12.25,  published: true },
+        { iso: "2027-02-28", label: "28 feb 2027", rate: 12.25,  published: true },
+        { iso: "2027-03-31", label: "31 mar 2027", rate: 12.25,  published: true },
+        { iso: "2027-04-30", label: "30 abr 2027", rate: 12.25,  published: true },
+        { iso: "2027-05-31", label: "31 may 2027", rate: 12.25,  published: true },
+        { iso: "2027-06-30", label: "30 jun 2027", rate: 12.25,  published: true },
+        { iso: "2027-07-30", label: "30 jul 2027", rate: 12.00,  published: true },
+        { iso: "2027-08-31", label: "31 ago 2027", rate: 12.00,  published: true },
+        { iso: "2027-09-30", label: "30 sep 2027", rate: 11.75,  published: true },
+        { iso: "2027-10-29", label: "29 oct 2027", rate: 11.50,  published: true },
+        { iso: "2027-11-30", label: "30 nov 2027", rate: 11.50,  published: true },
+        { iso: "2027-12-17", label: "17 dic 2027", rate: 11.125, published: true }
       ];
       // Instante de la decisión: anuncio del BanRep desde la 1:00 p. m. de Bogotá (UTC−5)
       function meetingInstant(iso) {
         var p = iso.split("-");
         return Date.UTC(+p[0], +p[1] - 1, +p[2], 18, 0, 0);
       }
-      var NEXT_DECISION = meetingInstant(MEETINGS[1].iso);
+      var NEXT_DECISION = meetingInstant(MEETINGS[0].iso);
 
       // ============ Formato es-CO: coma decimal ============
-      function fmtPct(x) { return x.toFixed(2).replace(".", ",") + "%"; }
+      function fmtPct(x) {
+        // 12,25% / 11,125%: hasta 3 decimales, sin ceros finales
+        var s = x.toFixed(3).replace(/0+$/, "").replace(/\.$/, ".00");
+        if (s.split(".")[1].length === 1) s += "0";
+        return s.replace(".", ",") + "%";
+      }
+      function toBps(diff) { return Math.sign(diff) * Math.round(Math.abs(diff) * 100); }
       function fmtBps(b) {
         if (b === 0) return "0 pb";
         return (b > 0 ? "+" : "−") + Math.abs(b) + " pb";
@@ -281,8 +291,8 @@
         var prev = CURRENT_RATE;
         for (var i = 0; i < MEETINGS.length; i++) {
           var m = MEETINGS[i];
-          var chgPrev = Math.round((m.rate - prev) * 100);
-          var chgCur = Math.round((m.rate - CURRENT_RATE) * 100);
+          var chgPrev = toBps(m.rate - prev);
+          var chgCur = toBps(m.rate - CURRENT_RATE);
           prev = m.rate;
           html += '<div class="trow">' +
             '<div><div class="m-label">' + m.label + '</div>' +
@@ -301,7 +311,7 @@
         var mL = 64, mR = 16, mT = 8, mB = 26;
         var plotW = W - mL - mR, plotH = H - mT - mB;
 
-        // Punto "hoy" (fecha de Bogotá) a la tasa vigente + las 9 reuniones
+        // Punto "hoy" (fecha de Bogotá) a la tasa vigente + las 12 reuniones
         var todayIso = new Intl.DateTimeFormat("en-CA", {
           timeZone: "America/Bogota", year: "numeric", month: "2-digit", day: "2-digit"
         }).format(new Date());
